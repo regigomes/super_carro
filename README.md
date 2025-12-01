@@ -1,4 +1,4 @@
-# Exercicio em andamento, aulas de testes automáticos. 
+# Exercicio aulas de testes automáticos. 
 # super_carro 
 Projeto Java que simula o funcionamento básico de um carro.
 
